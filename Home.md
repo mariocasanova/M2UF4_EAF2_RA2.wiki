@@ -107,11 +107,11 @@ De nou comproveu la connexió i mireu les taules i podeu crear una taula o inser
 
 ![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/instalacio.png)
 
-phpinstall
+![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/phpinstall.png)
 
 crearsv
 
-dins
+![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/dins.png)
 
 ---
 
@@ -122,9 +122,9 @@ dins
 Per importar fitxers .sql amb una seqüència d’instruccions sql es pot fer de dues formes
 diferents. Des de el nostre sistema utilitzant l’ordre
 
-scriptafegit
+![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/scriptafegit.png)
 
-consultadmin
+![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/consultadmin.png)
 
 `$psql postgres -f arxiu.psql ( on postgres es el nom del bd a executar el fitxer arxiu.sql)`
 
@@ -136,7 +136,7 @@ vist.
 
 Axí tindreu les taules productes, proveidors, preus i guanys amb alguns registres.
 
-psqlscript
+![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/psqlscript.png)
 
 
 Per què seveix la instrucció \! pwd ? Per que pot ser útil ?
@@ -151,11 +151,12 @@ d’una base de dades Postgres.
 **1** - Executeu l’ordre i expliqeu el significat de cada variable.
 
 \echo :DBNAME :ENCODING :HOST :PORT :USER ;
-comandapostgres
+
+![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/comandapostgres.png)
 
 - Aquesta comanda ens retorna:
 
-retorn 
+![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/retorn .png)
 
 **2** – Formats de sortida:
 
@@ -165,7 +166,7 @@ retorn
 
  - SELECT * FROM GENT WHERE nom = 'mario' \g /home/mario/Escritorio/que.sql
 
-queryg
+![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/queryg.png)
 
  - 2 – Mitjançant ordre \o: indicant la sortida de sentències d’ara endavant. ( tornar a
        executar \o per la sortida estandar)
@@ -181,12 +182,12 @@ Feu al menys 3 proves canviant la sortida (fitxer, sortida estandar)
 
 - `SELECT * FROM GENT WHERE nom = 'mario' \g /home/mario/Escritorio/prova1.sql`
 
-prova1
+![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/prova1.png)
 
 - `SELECT * FROM GENT WHERE nom = 'mario' \o /home/mario/Escritorio/prova1.sql`
 - `SELECT * FROM GENT;`
 
-prova2
+![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/prova2.png)
 
 **3** – Especificar formats de sortida amb l’ordre pset. Els formats de sortida són aligned,
 unaligned, html i làtex ( especial interès aquests dos darrers).
@@ -200,64 +201,64 @@ Feu al menys 5 proves canviant el format de sortida.
 
 - Format `html`:
 
-fhtml
+![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/fhtml.png)
 
 - Format `latex`:
 
-flatex
+![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/flatex.png)
 
 - Format `unaligned`:
 
-funaligned
+![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/funaligned.png)
 
 - Format `aligned`:
 
-faligned
+![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/faligned.png)
 
 - Format `wrapped`:
 
-fwrapped
+![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/fwrapped.png)
 
 
 **4** – Combinar els apartats anteriors. Canviant format de sortida i
 sortida.
 
 **5** Per que serveixen les orders ( des de consola de postgres):
-\l
+
+`\l`
 
 - Mostra una llista de totes les base de dades.
 
-llista
+![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/llista.png)
 
-\d : Ficar només \d i \d nom_taula ( ex: proveidors).
-L 'ordre \d és útil per
-mostrar informació sobre l'SGBD: taules, índexs,
+`\d` : Ficar només `\d` i `\d nom_taula` ( ex: proveidors).
+
+L 'ordre `\d` és útil per mostrar informació sobre l'SGBD: taules, índexs,
 
 - Mostra informació sobre les taules (schema,name,owner)
 
-list2
+![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/list2.png)
 
 - Mostra informació sobre aquella taula especificada
 
-list3
+![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/list3.png)
 
 **6** – Creeu una base de dades nova : provaAlmata.
 
-creardb
+![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/creardb.png)
 
 **7** – Us podeu conectar des de consola a la nova base de dades.
 
-terminalbd
+![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/terminalbd.png)
 
 **8** – Mireu els usuaris : \du. Quin son ? Tenen alguna similitut amb els
 vostres usuaris de la vostra base de dades
 
-usuaris
+![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/usuaris.png)
 
 **9** – Torneu a la vostra base de dades.
 
 `\c gent`
-
 
 # **5 Instal.lar pgAdmin4**
 

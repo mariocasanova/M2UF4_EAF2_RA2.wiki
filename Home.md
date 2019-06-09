@@ -225,11 +225,9 @@ sortida.
 
 **5** Per que serveixen les orders ( des de consola de postgres):
 
-`\l`
+`\l` - Mostra una llista de totes les base de dades.
 
-- Mostra una llista de totes les base de dades.
-
-![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/llista.png)
+![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/list.png)
 
 `\d` : Ficar només `\d` i `\d nom_taula` ( ex: proveidors).
 

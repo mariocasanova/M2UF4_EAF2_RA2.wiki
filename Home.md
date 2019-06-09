@@ -107,3 +107,35 @@ De nou comproveu la connexió i mireu les taules i podeu crear una taula o inser
 
 ![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/instalacio.png)
 
+phpinstall
+
+crearsv
+
+dins
+
+---
+
+# **3 Carregar un fitxer .sql**
+
+---
+
+Per importar fitxers .sql amb una seqüència d’instruccions sql es pot fer de dues formes
+diferents. Des de el nostre sistema utilitzant l’ordre
+
+`$psql postgres -f arxiu.psql ( on postgres es el nom del bd a executar el fitxer arxiu.sql)`
+
+I des-de dintre del nostre SGBD utilitzant la comanda \i nom_fitxer.psql :
+
+Heu de copiar i inserir ( Bases de dades) les pàgines de 22 i 23. Per això primer heu de
+copiar i crear un fitxer .sql amb les instruccions. Executeu el fitxer d’alguna de les formes que hem
+vist. 
+
+Axí tindreu les taules productes, proveidors, preus i guanys amb alguns registres.
+
+scriptafegit
+
+consultadmin
+
+Per què seveix la instrucció \! pwd ? Per que pot ser útil ?
+
+- Serveix per executar una comanda dins del servidor. Per a la carrega de arxius `.sql` desde path relatiu.

@@ -81,7 +81,7 @@ Proveu que us heu connectat mirant les taules que hi ha i les bases de dades.
 En la configuracio aneu Add connection to a server ( representat a la toolbar amb un endoll). I
 a les propietats heu d’omplir els camps de forma adient. Us ha de quedar alguna cosa semblant a:
 
-![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/pdadminconnect.png)
+![](https://github.com/mariocasanova/M2UF4_EAF2_RA2/blob/master/pgadminconnect.png)
 
 De nou comproveu la connexió i mireu les taules i podeu crear una taula o inserir algun element.
 
